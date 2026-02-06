@@ -9,7 +9,7 @@ const PORT = 3000;
 
 // 4. Definir la ruta raíz (GET /)
 app.get('/', (req, res) => {
-    res.send('¡Hola Mundo con Express! lala🚀');
+    res.send('¡Hola Mundo con Express!🚀');
 });
 
 // 5. Iniciar el servidor
